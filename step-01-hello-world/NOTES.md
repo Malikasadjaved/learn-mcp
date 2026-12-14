@@ -60,6 +60,6 @@ Practice: TBD
 
 ## Reflection
 
-- What I learned: TBD
-- What was hard and how I got past it: TBD
-- What I will learn next on my own: TBD
+- What I learned: I learned the difference between an API and MCP and how MCP works, and how to build an MCP server from scratch.
+- What was hard and how I got past it: I had some issues working with Cloudflare, and I found how to resolve the subdomain issue on Cloudflare while deploying the MCP server.
+- What I will learn next on my own: Step 02, designing good tools, the next step in the bootcamp.
